@@ -1,0 +1,26 @@
+# Copy to terraform.tfvars (git-ignored) and fill in.
+owner       = "Ivanko"
+alert_email = "you@example.com"
+
+# git commit SHA of the images pushed to ECR (see README "Build and push").
+backend_image_tag = "<COMMIT_SHA>"
+web_image_tag     = "<COMMIT_SHA>"
+
+# Leave empty for an HTTP-only demo on the ALB DNS name.
+domain_name     = ""
+route53_zone_id = ""
+
+smtp = {
+  host       = "smtp.gmail.com"
+  port       = 587
+  username   = "you@gmail.com"
+  use_tls    = true
+  email_from = "Cadmus <you@gmail.com>"
+}
+
+# HA profile (higher cost):
+# nat_gateway_per_az = true
+# db_multi_az        = true
+# redis_replicas     = 1
+# api = { cpu = 512, memory = 1024, desired_count = 2, min_count = 2, max_count = 4 }
+# web = { cpu = 256, memory = 512, desired_count = 2, min_count = 2, max_count = 2 }

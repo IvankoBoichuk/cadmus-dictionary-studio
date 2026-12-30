@@ -1,0 +1,9 @@
+# State holds generated DB/Redis passwords; tfvars hold account-specific data.
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+terraform.tfvars
+*.auto.tfvars
+backend.tf
+crash.log

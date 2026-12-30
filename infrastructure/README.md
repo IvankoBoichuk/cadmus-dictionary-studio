@@ -32,5 +32,11 @@ Implemented stateless services:
   through Nginx, publishes the configurable host port, and proxies same-origin
   `/api` requests to the Compose API service.
 
+Cloud deployment:
+
+- `aws/` provisions one AWS environment with Terraform (ECS Fargate, RDS,
+  ElastiCache, S3, ALB, monitoring). See `aws/README.md` for the runbook and
+  current blockers.
+
 Future extension points are added only by their owning Stories; there are no
 placeholder services in the Compose file.
